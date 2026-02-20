@@ -1,0 +1,83 @@
+.recent-files-container {
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	padding-top: 10vh;
+	height: 100%;
+	overflow-y: auto;
+}
+
+.recent-files-wrapper {
+	width: 100%;
+	max-width: 600px;
+	padding: 0 24px;
+}
+
+.recent-files-header {
+	margin-bottom: 16px;
+}
+
+.recent-files-title {
+	font-size: 1.2em;
+	font-weight: 600;
+	color: var(--text-muted);
+	margin: 0;
+}
+
+.recent-files-list {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.recent-files-row {
+	padding: 10px 12px;
+	border-radius: var(--radius-s);
+	cursor: pointer;
+	transition: background-color 120ms ease;
+}
+
+.recent-files-row:hover {
+	background-color: var(--background-modifier-hover);
+}
+
+.recent-files-name {
+	font-size: 1em;
+	font-weight: 500;
+	color: var(--text-normal);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	line-height: 1.4;
+}
+
+.recent-files-meta {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: 2px;
+	gap: 16px;
+}
+
+.recent-files-time {
+	font-size: 0.78em;
+	color: var(--text-faint);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	min-width: 0;
+	flex: 1;
+}
+
+.recent-files-path {
+	font-size: 0.78em;
+	color: var(--text-faint);
+	white-space: nowrap;
+	flex-shrink: 0;
+}
+
+.recent-files-empty {
+	color: var(--text-muted);
+	font-style: italic;
+	padding: 12px;
+}

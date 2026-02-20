@@ -1,0 +1,9 @@
+{
+	"id": "recent-files-new-tab",
+	"name": "Show Recent Files in New Tab Page",
+	"version": "0.0.1",
+	"minAppVersion": "1.0.0",
+	"description": "Replaces the empty new tab page with a list of recently modified files.",
+	"author": "shodgdon",
+	"isDesktopOnly": false
+}
